@@ -1,0 +1,749 @@
+{
+  "seed": 42,
+  "holdout_fraction": 0.2,
+  "training_subjects": 1213,
+  "holdout_subjects": 243,
+  "development_subjects": 970,
+  "joint_target_counts_before_split": {
+    "0_0": 216,
+    "0_1": 166,
+    "1_0": 581,
+    "1_1": 250
+  },
+  "joint_target_counts_development": {
+    "0_0": 173,
+    "0_1": 133,
+    "1_0": 464,
+    "1_1": 200
+  },
+  "joint_target_counts_holdout": {
+    "0_0": 43,
+    "0_1": 33,
+    "1_0": 117,
+    "1_1": 50
+  },
+  "development_merged_shape_including_id_and_targets": [
+    970,
+    19930
+  ],
+  "development_predictor_count": 19927,
+  "predictor_counts": {
+    "connectivity": 19900,
+    "quantitative_metadata": 18,
+    "coded_categorical_metadata": 9
+  },
+  "target_columns": [
+    "ADHD_Outcome",
+    "Sex_F"
+  ],
+  "id_merge_checks": {
+    "categorical metadata": {
+      "rows": 1213,
+      "unique_ids": 1213,
+      "unmatched_ids_vs_targets": 0
+    },
+    "quantitative metadata": {
+      "rows": 1213,
+      "unique_ids": 1213,
+      "unmatched_ids_vs_targets": 0
+    },
+    "connectivity": {
+      "rows": 1213,
+      "unique_ids": 1213,
+      "unmatched_ids_vs_targets": 0
+    },
+    "targets": {
+      "rows": 1213,
+      "unique_ids": 1213,
+      "unmatched_ids_vs_targets": 0
+    }
+  },
+  "merge_relationships": "one_to_one; keyed exclusively by participant_id",
+  "development_class_counts": {
+    "ADHD_Outcome": {
+      "0": 306,
+      "1": 664
+    },
+    "Sex_F": {
+      "0": 637,
+      "1": 333
+    }
+  },
+  "development_metadata_missingness": {
+    "total_missing_cells": 912,
+    "possible_cells": 26190,
+    "rate": 0.03482245131729668,
+    "by_feature": {
+      "PreInt_Demos_Fam_Child_Ethnicity": 39,
+      "PreInt_Demos_Fam_Child_Race": 46,
+      "MRI_Track_Scan_Location": 2,
+      "Barratt_Barratt_P1_Edu": 14,
+      "Barratt_Barratt_P1_Occ": 27,
+      "Barratt_Barratt_P2_Edu": 161,
+      "Barratt_Barratt_P2_Occ": 183,
+      "EHQ_EHQ_Total": 9,
+      "ColorVision_CV_Score": 16,
+      "APQ_P_APQ_P_CP": 9,
+      "APQ_P_APQ_P_ID": 9,
+      "APQ_P_APQ_P_INV": 9,
+      "APQ_P_APQ_P_OPD": 9,
+      "APQ_P_APQ_P_PM": 9,
+      "APQ_P_APQ_P_PP": 9,
+      "SDQ_SDQ_Conduct_Problems": 9,
+      "SDQ_SDQ_Difficulties_Total": 9,
+      "SDQ_SDQ_Emotional_Problems": 9,
+      "SDQ_SDQ_Externalizing": 9,
+      "SDQ_SDQ_Generating_Impact": 9,
+      "SDQ_SDQ_Hyperactivity": 9,
+      "SDQ_SDQ_Internalizing": 9,
+      "SDQ_SDQ_Peer_Problems": 9,
+      "SDQ_SDQ_Prosocial": 9,
+      "MRI_Track_Age_at_Scan": 280
+    },
+    "highest_missing_rate_features": [
+      {
+        "feature": "Barratt_Barratt_P2_Occ",
+        "kind": "categorical",
+        "missing_count": 183,
+        "missing_rate": 0.18865979381443299
+      },
+      {
+        "feature": "Barratt_Barratt_P2_Edu",
+        "kind": "categorical",
+        "missing_count": 161,
+        "missing_rate": 0.16597938144329896
+      },
+      {
+        "feature": "PreInt_Demos_Fam_Child_Race",
+        "kind": "categorical",
+        "missing_count": 46,
+        "missing_rate": 0.04742268041237113
+      },
+      {
+        "feature": "PreInt_Demos_Fam_Child_Ethnicity",
+        "kind": "categorical",
+        "missing_count": 39,
+        "missing_rate": 0.04020618556701031
+      },
+      {
+        "feature": "Barratt_Barratt_P1_Occ",
+        "kind": "categorical",
+        "missing_count": 27,
+        "missing_rate": 0.027835051546391754
+      },
+      {
+        "feature": "Barratt_Barratt_P1_Edu",
+        "kind": "categorical",
+        "missing_count": 14,
+        "missing_rate": 0.01443298969072165
+      },
+      {
+        "feature": "MRI_Track_Scan_Location",
+        "kind": "categorical",
+        "missing_count": 2,
+        "missing_rate": 0.002061855670103093
+      },
+      {
+        "feature": "Basic_Demos_Enroll_Year",
+        "kind": "categorical",
+        "missing_count": 0,
+        "missing_rate": 0.0
+      }
+    ]
+  },
+  "development_metadata_summary": {
+    "quantitative": {
+      "EHQ_EHQ_Total": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": -100.0,
+        "q25": 46.67,
+        "median": 74.47,
+        "q75": 94.47,
+        "max": 100.0,
+        "mean": 58.61954214360042,
+        "std": 50.39407972626165
+      },
+      "ColorVision_CV_Score": {
+        "non_missing": 954,
+        "missing": 16,
+        "min": 0.0,
+        "q25": 14.0,
+        "median": 14.0,
+        "q75": 14.0,
+        "max": 14.0,
+        "mean": 13.40670859538784,
+        "std": 2.1672456940100635
+      },
+      "APQ_P_APQ_P_CP": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 2.0,
+        "q25": 3.0,
+        "median": 3.0,
+        "q75": 4.0,
+        "max": 12.0,
+        "mean": 3.8355879292403747,
+        "std": 1.3547843051032682
+      },
+      "APQ_P_APQ_P_ID": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 5.0,
+        "q25": 11.0,
+        "median": 13.0,
+        "q75": 16.0,
+        "max": 28.0,
+        "mean": 13.278876170655566,
+        "std": 3.6316406396685212
+      },
+      "APQ_P_APQ_P_INV": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 23.0,
+        "q25": 36.0,
+        "median": 40.0,
+        "q75": 43.0,
+        "max": 50.0,
+        "mean": 39.70343392299688,
+        "std": 4.918341381592954
+      },
+      "APQ_P_APQ_P_OPD": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 7.0,
+        "q25": 16.0,
+        "median": 18.0,
+        "q75": 20.0,
+        "max": 28.0,
+        "mean": 17.978147762747138,
+        "std": 3.3417406116638415
+      },
+      "APQ_P_APQ_P_PM": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 5.0,
+        "q25": 13.0,
+        "median": 16.0,
+        "q75": 20.0,
+        "max": 37.0,
+        "mean": 16.63891779396462,
+        "std": 5.197726313265266
+      },
+      "APQ_P_APQ_P_PP": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 13.0,
+        "q25": 23.0,
+        "median": 26.0,
+        "q75": 28.0,
+        "max": 30.0,
+        "mean": 25.48595213319459,
+        "std": 3.0591495880183843
+      },
+      "SDQ_SDQ_Conduct_Problems": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 0.0,
+        "q25": 0.0,
+        "median": 2.0,
+        "q75": 3.0,
+        "max": 10.0,
+        "mean": 2.097814776274714,
+        "std": 2.0577104517294056
+      },
+      "SDQ_SDQ_Difficulties_Total": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 0.0,
+        "q25": 7.0,
+        "median": 12.0,
+        "q75": 17.0,
+        "max": 34.0,
+        "mean": 12.220603537981269,
+        "std": 6.65153742017807
+      },
+      "SDQ_SDQ_Emotional_Problems": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 0.0,
+        "q25": 1.0,
+        "median": 2.0,
+        "q75": 4.0,
+        "max": 10.0,
+        "mean": 2.3413111342351716,
+        "std": 2.214076638797684
+      },
+      "SDQ_SDQ_Externalizing": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 0.0,
+        "q25": 4.0,
+        "median": 7.0,
+        "q75": 11.0,
+        "max": 20.0,
+        "mean": 7.592091571279917,
+        "std": 4.206158666163142
+      },
+      "SDQ_SDQ_Generating_Impact": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 0.0,
+        "q25": 2.0,
+        "median": 4.0,
+        "q75": 6.0,
+        "max": 10.0,
+        "mean": 4.085327783558793,
+        "std": 2.8179120376301707
+      },
+      "SDQ_SDQ_Hyperactivity": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 0.0,
+        "q25": 4.0,
+        "median": 5.0,
+        "q75": 8.0,
+        "max": 10.0,
+        "mean": 5.494276795005203,
+        "std": 2.842793982593776
+      },
+      "SDQ_SDQ_Internalizing": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 0.0,
+        "q25": 2.0,
+        "median": 4.0,
+        "q75": 7.0,
+        "max": 17.0,
+        "mean": 4.628511966701352,
+        "std": 3.5713528558447427
+      },
+      "SDQ_SDQ_Peer_Problems": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 0.0,
+        "q25": 0.0,
+        "median": 2.0,
+        "q75": 4.0,
+        "max": 9.0,
+        "mean": 2.287200832466181,
+        "std": 2.1077072284038816
+      },
+      "SDQ_SDQ_Prosocial": {
+        "non_missing": 961,
+        "missing": 9,
+        "min": 1.0,
+        "q25": 6.0,
+        "median": 8.0,
+        "q75": 10.0,
+        "max": 10.0,
+        "mean": 7.72528616024974,
+        "std": 2.0994730356453766
+      },
+      "MRI_Track_Age_at_Scan": {
+        "non_missing": 690,
+        "missing": 280,
+        "min": 0.0,
+        "q25": 8.8272585,
+        "median": 10.7764085,
+        "q75": 13.591347,
+        "max": 21.463609,
+        "mean": 11.304539785507247,
+        "std": 3.230762881470033
+      }
+    },
+    "categorical": {
+      "Basic_Demos_Enroll_Year": {
+        "2015": 24,
+        "2016": 154,
+        "2017": 208,
+        "2018": 332,
+        "2019": 248,
+        "2020": 4
+      },
+      "Basic_Demos_Study_Site": {
+        "1": 518,
+        "2": 10,
+        "3": 342,
+        "4": 100
+      },
+      "PreInt_Demos_Fam_Child_Ethnicity": {
+        "0.0": 625,
+        "1.0": 230,
+        "2.0": 61,
+        "3.0": 15,
+        "Missing": 39
+      },
+      "PreInt_Demos_Fam_Child_Race": {
+        "0.0": 456,
+        "1.0": 144,
+        "10.0": 9,
+        "11.0": 6,
+        "2.0": 100,
+        "3.0": 25,
+        "4.0": 8,
+        "7.0": 2,
+        "8.0": 156,
+        "9.0": 18,
+        "Missing": 46
+      },
+      "MRI_Track_Scan_Location": {
+        "1.0": 139,
+        "2.0": 430,
+        "3.0": 368,
+        "4.0": 31,
+        "Missing": 2
+      },
+      "Barratt_Barratt_P1_Edu": {
+        "12.0": 79,
+        "15.0": 133,
+        "18.0": 340,
+        "21.0": 367,
+        "3.0": 5,
+        "6.0": 10,
+        "9.0": 22,
+        "Missing": 14
+      },
+      "Barratt_Barratt_P1_Occ": {
+        "0.0": 234,
+        "10.0": 5,
+        "15.0": 28,
+        "20.0": 29,
+        "25.0": 62,
+        "30.0": 129,
+        "35.0": 170,
+        "40.0": 125,
+        "45.0": 140,
+        "5.0": 21,
+        "Missing": 27
+      },
+      "Barratt_Barratt_P2_Edu": {
+        "12.0": 130,
+        "15.0": 140,
+        "18.0": 233,
+        "21.0": 257,
+        "3.0": 4,
+        "6.0": 12,
+        "9.0": 33,
+        "Missing": 161
+      },
+      "Barratt_Barratt_P2_Occ": {
+        "0.0": 55,
+        "10.0": 31,
+        "15.0": 70,
+        "20.0": 31,
+        "25.0": 22,
+        "30.0": 118,
+        "35.0": 154,
+        "40.0": 95,
+        "45.0": 185,
+        "5.0": 26,
+        "Missing": 183
+      }
+    }
+  },
+  "development_metadata_iqr_outliers": {
+    "EHQ_EHQ_Total": {
+      "iqr_lower": -25.029999999999987,
+      "iqr_upper": 166.17,
+      "flagged_count": 93,
+      "flagged_rate": 0.0967741935483871
+    },
+    "ColorVision_CV_Score": {
+      "iqr_lower": 14.0,
+      "iqr_upper": 14.0,
+      "flagged_count": 175,
+      "flagged_rate": 0.18343815513626835
+    },
+    "APQ_P_APQ_P_CP": {
+      "iqr_lower": 1.5,
+      "iqr_upper": 5.5,
+      "flagged_count": 105,
+      "flagged_rate": 0.10926118626430802
+    },
+    "APQ_P_APQ_P_ID": {
+      "iqr_lower": 3.5,
+      "iqr_upper": 23.5,
+      "flagged_count": 3,
+      "flagged_rate": 0.003121748178980229
+    },
+    "APQ_P_APQ_P_INV": {
+      "iqr_lower": 25.5,
+      "iqr_upper": 53.5,
+      "flagged_count": 3,
+      "flagged_rate": 0.003121748178980229
+    },
+    "APQ_P_APQ_P_OPD": {
+      "iqr_lower": 10.0,
+      "iqr_upper": 26.0,
+      "flagged_count": 12,
+      "flagged_rate": 0.012486992715920915
+    },
+    "APQ_P_APQ_P_PM": {
+      "iqr_lower": 2.5,
+      "iqr_upper": 30.5,
+      "flagged_count": 20,
+      "flagged_rate": 0.02081165452653486
+    },
+    "APQ_P_APQ_P_PP": {
+      "iqr_lower": 15.5,
+      "iqr_upper": 35.5,
+      "flagged_count": 1,
+      "flagged_rate": 0.001040582726326743
+    },
+    "SDQ_SDQ_Conduct_Problems": {
+      "iqr_lower": -4.5,
+      "iqr_upper": 7.5,
+      "flagged_count": 13,
+      "flagged_rate": 0.013527575442247659
+    },
+    "SDQ_SDQ_Difficulties_Total": {
+      "iqr_lower": -8.0,
+      "iqr_upper": 32.0,
+      "flagged_count": 1,
+      "flagged_rate": 0.001040582726326743
+    },
+    "SDQ_SDQ_Emotional_Problems": {
+      "iqr_lower": -3.5,
+      "iqr_upper": 8.5,
+      "flagged_count": 11,
+      "flagged_rate": 0.011446409989594173
+    },
+    "SDQ_SDQ_Externalizing": {
+      "iqr_lower": -6.5,
+      "iqr_upper": 21.5,
+      "flagged_count": 0,
+      "flagged_rate": 0.0
+    },
+    "SDQ_SDQ_Generating_Impact": {
+      "iqr_lower": -4.0,
+      "iqr_upper": 12.0,
+      "flagged_count": 0,
+      "flagged_rate": 0.0
+    },
+    "SDQ_SDQ_Hyperactivity": {
+      "iqr_lower": -2.0,
+      "iqr_upper": 14.0,
+      "flagged_count": 0,
+      "flagged_rate": 0.0
+    },
+    "SDQ_SDQ_Internalizing": {
+      "iqr_lower": -5.5,
+      "iqr_upper": 14.5,
+      "flagged_count": 10,
+      "flagged_rate": 0.01040582726326743
+    },
+    "SDQ_SDQ_Peer_Problems": {
+      "iqr_lower": -6.0,
+      "iqr_upper": 10.0,
+      "flagged_count": 0,
+      "flagged_rate": 0.0
+    },
+    "SDQ_SDQ_Prosocial": {
+      "iqr_lower": 0.0,
+      "iqr_upper": 16.0,
+      "flagged_count": 0,
+      "flagged_rate": 0.0
+    },
+    "MRI_Track_Age_at_Scan": {
+      "iqr_lower": 1.681125749999997,
+      "iqr_upper": 20.737479750000002,
+      "flagged_count": 4,
+      "flagged_rate": 0.005797101449275362
+    }
+  },
+  "connectivity_analysis": {
+    "feature_count": 19900,
+    "subject_count": 970,
+    "sampled_cells_for_value_distribution": 250000,
+    "sampled_value_min": -0.778867834822348,
+    "sampled_value_max": 0.9379782772998082,
+    "sampled_value_mean": 0.021943375313139814,
+    "sampled_value_std": 0.25147567127795983,
+    "feature_mean_range": [
+      -0.3648124058204612,
+      0.8619396224375182
+    ],
+    "feature_std_range": [
+      0.0731310279023266,
+      0.3510597045604308
+    ],
+    "constant_or_near_constant_features_std_le_1e_8": 0,
+    "exact_duplicate_feature_groups": [],
+    "correlation_sample_feature_count": 400,
+    "correlation_cutoff_abs": 0.95,
+    "high_correlated_sample_pair_count": 0,
+    "sample_pair_count_abs_corr_ge_0_90": 0,
+    "maximum_sampled_abs_feature_correlation": 0.7783577963829972,
+    "highest_correlated_sample_pairs": [
+      {
+        "feature_a": "37throw_98thcolumn",
+        "feature_b": "98throw_139thcolumn",
+        "pearson_r": 0.7783577963829972
+      },
+      {
+        "feature_a": "11throw_24thcolumn",
+        "feature_b": "24throw_105thcolumn",
+        "pearson_r": 0.7586868741202414
+      },
+      {
+        "feature_a": "36throw_56thcolumn",
+        "feature_b": "37throw_56thcolumn",
+        "pearson_r": 0.7324322125337681
+      },
+      {
+        "feature_a": "41throw_82thcolumn",
+        "feature_b": "41throw_190thcolumn",
+        "pearson_r": 0.7120320383564389
+      },
+      {
+        "feature_a": "106throw_176thcolumn",
+        "feature_b": "109throw_176thcolumn",
+        "pearson_r": 0.7107819022328605
+      },
+      {
+        "feature_a": "88throw_99thcolumn",
+        "feature_b": "99throw_188thcolumn",
+        "pearson_r": 0.7034849503233287
+      },
+      {
+        "feature_a": "9throw_139thcolumn",
+        "feature_b": "106throw_139thcolumn",
+        "pearson_r": 0.7021383069561393
+      },
+      {
+        "feature_a": "80throw_133thcolumn",
+        "feature_b": "80throw_135thcolumn",
+        "pearson_r": 0.6897818898013479
+      },
+      {
+        "feature_a": "16throw_98thcolumn",
+        "feature_b": "98throw_139thcolumn",
+        "pearson_r": 0.6793811122869171
+      },
+      {
+        "feature_a": "62throw_74thcolumn",
+        "feature_b": "62throw_83thcolumn",
+        "pearson_r": 0.6613590670497975
+      },
+      {
+        "feature_a": "76throw_119thcolumn",
+        "feature_b": "77throw_119thcolumn",
+        "pearson_r": 0.6542019171590578
+      },
+      {
+        "feature_a": "16throw_98thcolumn",
+        "feature_b": "37throw_98thcolumn",
+        "pearson_r": 0.6503202997449691
+      },
+      {
+        "feature_a": "25throw_177thcolumn",
+        "feature_b": "128throw_177thcolumn",
+        "pearson_r": 0.6434175894220657
+      },
+      {
+        "feature_a": "22throw_33thcolumn",
+        "feature_b": "22throw_59thcolumn",
+        "pearson_r": 0.6405226224046884
+      },
+      {
+        "feature_a": "19throw_199thcolumn",
+        "feature_b": "121throw_199thcolumn",
+        "pearson_r": 0.6345218738341961
+      },
+      {
+        "feature_a": "11throw_176thcolumn",
+        "feature_b": "106throw_176thcolumn",
+        "pearson_r": 0.6316081790998349
+      },
+      {
+        "feature_a": "71throw_170thcolumn",
+        "feature_b": "71throw_189thcolumn",
+        "pearson_r": 0.6270609218323496
+      },
+      {
+        "feature_a": "153throw_163thcolumn",
+        "feature_b": "154throw_163thcolumn",
+        "pearson_r": 0.6111273805608166
+      },
+      {
+        "feature_a": "0throw_95thcolumn",
+        "feature_b": "11throw_95thcolumn",
+        "pearson_r": 0.5999951939180506
+      },
+      {
+        "feature_a": "16throw_42thcolumn",
+        "feature_b": "42throw_139thcolumn",
+        "pearson_r": 0.5932258034692539
+      }
+    ],
+    "correlation_sample_note": "Pearson correlations among 400 feature columns chosen by a fixed seed; not a full feature-pair scan."
+  },
+  "notes": [
+    "EDA, missingness, correlations, and plots use development subjects only.",
+    "No global imputation or other learned preprocessing was performed.",
+    "No classification model was trained.",
+    "No TEST data or TEST labels were read by this script."
+  ],
+  "development_joint_target_counts": {
+    "0_0": 173,
+    "0_1": 133,
+    "1_0": 464,
+    "1_1": 200
+  },
+  "quantitative_metadata_high_correlations_abs_0_80": [
+    {
+      "feature_a": "SDQ_SDQ_Externalizing",
+      "feature_b": "SDQ_SDQ_Hyperactivity",
+      "spearman_rho": 0.9065216757290591
+    },
+    {
+      "feature_a": "SDQ_SDQ_Difficulties_Total",
+      "feature_b": "SDQ_SDQ_Externalizing",
+      "spearman_rho": 0.8814238979446343
+    },
+    {
+      "feature_a": "SDQ_SDQ_Emotional_Problems",
+      "feature_b": "SDQ_SDQ_Internalizing",
+      "spearman_rho": 0.8227949861161609
+    },
+    {
+      "feature_a": "SDQ_SDQ_Difficulties_Total",
+      "feature_b": "SDQ_SDQ_Internalizing",
+      "spearman_rho": 0.8222877708533767
+    },
+    {
+      "feature_a": "SDQ_SDQ_Internalizing",
+      "feature_b": "SDQ_SDQ_Peer_Problems",
+      "spearman_rho": 0.8222549266178911
+    }
+  ],
+  "categorical_metadata_high_associations_cramers_v_ge_0_50": [
+    {
+      "feature_a": "PreInt_Demos_Fam_Child_Ethnicity",
+      "feature_b": "PreInt_Demos_Fam_Child_Race",
+      "cramers_v": 0.5120535202442319
+    },
+    {
+      "feature_a": "Basic_Demos_Enroll_Year",
+      "feature_b": "MRI_Track_Scan_Location",
+      "cramers_v": 0.5008653775437457
+    }
+  ],
+  "files_written": [
+    "outputs/holdout_ids.csv",
+    "outputs/development_ids.csv",
+    "outputs/metadata_missingness.csv",
+    "outputs/metadata_iqr_outliers.csv",
+    "outputs/quantitative_metadata_spearman_correlation.csv",
+    "outputs/categorical_metadata_cramers_v.csv",
+    "outputs/connectivity_high_correlations_sample.csv",
+    "outputs/figures/01_adhd_outcome_distribution.png",
+    "outputs/figures/02_sex_f_distribution.png",
+    "outputs/figures/03_metadata_missingness.png",
+    "outputs/figures/04_quantitative_distributions.png",
+    "outputs/figures/05_categorical_distributions.png",
+    "outputs/figures/06_metadata_correlation.png",
+    "outputs/figures/07_connectivity_distribution.png"
+  ]
+}

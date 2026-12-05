@@ -1,0 +1,11 @@
+# Raw competition files are local inputs and must never be committed.
+Dataset/
+__pycache__/
+.ipynb_checkpoints/
+.presentation-build/
+.presentation-output/
+.runcheck/
+*.py[cod]
+.venv/
+venv/
+*.log

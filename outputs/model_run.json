@@ -1,0 +1,49 @@
+{
+  "seed": 42,
+  "folds": 5,
+  "n_development": 970,
+  "n_holdout": 243,
+  "n_test": 304,
+  "final_model": "Tuned Logistic Regression (combined) [FINAL]",
+  "final_configuration": "combined",
+  "selected_parameters": [
+    "{'C': 1.0, 'class_weight': 'balanced', 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': 0.0, 'max_iter': 1000, 'n_jobs': None, 'penalty': 'deprecated', 'random_state': 42, 'solver': 'lbfgs', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}",
+    "{'C': 0.1, 'class_weight': 'balanced', 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': 0.0, 'max_iter': 1000, 'n_jobs': None, 'penalty': 'deprecated', 'random_state': 42, 'solver': 'lbfgs', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}"
+  ],
+  "cv_final_mean": 0.6945276784140934,
+  "cv_final_sd": 0.016560987775101677,
+  "holdout": {
+    "ADHD F1 (weighted)": 0.788,
+    "Sex F1 (weighted)": 0.606,
+    "Project Score": 0.697,
+    "ADHD Accuracy": 0.7,
+    "Sex Accuracy": 0.687,
+    "ADHD confusion matrix": [
+      [
+        44,
+        32
+      ],
+      [
+        41,
+        126
+      ]
+    ],
+    "Sex confusion matrix": [
+      [
+        118,
+        42
+      ],
+      [
+        34,
+        49
+      ]
+    ],
+    "model": "Tuned Logistic Regression (combined) [FINAL]"
+  },
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1"
+  }
+}

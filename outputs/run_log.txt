@@ -1,0 +1,13 @@
+Independent notebook execution record — 2026-12-05
+
+Environment: Python 3.13.5, NumPy 2.3.5, pandas 2.3.3, scikit-learn 1.9.1; package pins are in requirements.txt.
+Notebook: run_all.ipynb, executed from the repository root in a fresh kernel. The notebook runs Phase 2 preprocessing/EDA followed by the Phase 3–8 modeling pipeline.
+Random seed: 42.
+
+Run 1: all notebook cells completed. The selected-model development CV project score was 0.695 +/- 0.017; the protected holdout project score was 0.697. The holdout confusion matrices and 304-row submission were produced.
+Run 2: all notebook cells completed in a second fresh kernel. The same CV score, holdout metrics, confusion matrices, and submission row count were reproduced.
+Run 3: Phase 2 completed, but the modeling cell exceeded the 3,600-second execution timeout. It did not produce a completed third result and is not counted as a successful reproducibility run. The outputs directory therefore retains the completed Run 2 modeling outputs.
+
+The first two notebook executions reached the explicit notebook completion marker with no cell exception. The outer nbclient wrapper returned exit code 1 after kernel teardown on both full runs; a one-cell nbclient sanity run showed the same teardown exit behavior. This wrapper exit code is recorded as an environment/tooling limitation and was not treated as a third model result.
+
+Reproduction command: from the repository root, install requirements.txt and execute run_all.ipynb with Jupyter/nbclient. The third run's timeout means three successful full executions could not be confirmed within the available runtime.

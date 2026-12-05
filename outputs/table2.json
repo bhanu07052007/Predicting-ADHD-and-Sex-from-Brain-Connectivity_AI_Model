@@ -1,0 +1,28 @@
+{
+  "ADHD F1 (weighted)": 0.788,
+  "Sex F1 (weighted)": 0.606,
+  "Project Score": 0.697,
+  "ADHD Accuracy": 0.7,
+  "Sex Accuracy": 0.687,
+  "ADHD confusion matrix": [
+    [
+      44,
+      32
+    ],
+    [
+      41,
+      126
+    ]
+  ],
+  "Sex confusion matrix": [
+    [
+      118,
+      42
+    ],
+    [
+      34,
+      49
+    ]
+  ],
+  "model": "Tuned Logistic Regression (combined) [FINAL]"
+}
