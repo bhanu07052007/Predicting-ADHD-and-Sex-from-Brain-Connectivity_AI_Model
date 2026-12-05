@@ -12,7 +12,7 @@ Audit date: 2026-12-05. The audit records the state of the submitted artifacts a
 | Report | PASS | `CS24B1032_report.pdf` has 6 pages total (5 body pages plus references/declaration), extracts without replacement glyphs, includes the AI-use declaration, and was rendered for visual review. |
 | Slides | PASS | `CS24B1032_slides.pdf` and editable `.pptx` have 6 slides at 16:9. Every slide was rendered and visually reviewed; the deck passed the local PPTX finalizer with an editable native Table 1 and chart. |
 | Reproducibility | NEEDS ATTENTION | Two fresh-kernel notebook runs completed and reproduced results. The third modeling cell exceeded a 3,600-second timeout, so three successful full runs could not be confirmed. See `outputs/run_log.txt`. |
-| Git and deliverable hygiene | IN PROGRESS | Raw `Dataset/` is ignored. Final staged-file review, commit, and push remain. |
+| Git and deliverable hygiene | PASS | Raw `Dataset/` is ignored and absent from the index. The staged-file review found no credentials or unnecessary large files. The final commit is pushed and `origin/main` matches local `main`. |
 | CV estimate after tuning | NEEDS ATTENTION | C was selected using three of the same five folds used for the final model's reported CV row. This does not expose the holdout, but the CV estimate is selection-affected. Nested CV was not run within the available compute time. Disclosed in the report, slides, and model-comparison notes. |
 
 ## Numeric consistency checks

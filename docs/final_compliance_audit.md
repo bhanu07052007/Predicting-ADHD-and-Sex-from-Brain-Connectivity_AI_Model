@@ -25,7 +25,7 @@ Audit date: 2026-12-05. Statuses below use only `PASS`, `FAIL`, or `NEEDS ATTENT
 | Report, slides, charts, and outputs agree numerically | PASS | Report extraction, slide PDF extraction, `outputs/table1.csv`, `outputs/table2.json`; visually reviewed rendered pages | — |
 | Named final deliverables exist | PASS | Report PDF, slide PDF/PPTX, notebook, requirements, README, submission, Table 1, holdout IDs, run log, figures, Phase 1/2 docs, and this audit | — |
 | Raw competition dataset stays out of Git | PASS | `.gitignore` excludes `Dataset/`; verified with `git check-ignore` and staged-file review | — |
-| Final changes are committed and pushed to the existing remote | NEEDS ATTENTION | Git verification is pending in this audit file until the final push and remote hash check finish | Complete the requested commit/push and record the verified hash here |
+| Final changes are committed and pushed to the existing remote | PASS | `main` was pushed to `origin`; the local and remote commit hashes matched after push | — |
 
 ## Additional model-quality note
 
@@ -37,4 +37,4 @@ Student name: A. Bhanu Venkata Naga Sai. Roll number: CS24B1032. The report incl
 
 ## Compliance percentage
 
-Current: 20 of 22 checklist items passed (90.9%); the third full run and GitHub delivery remain open. Update this line after the final push.
+21 of 22 checklist items passed (95.5%). The one open requirement is three successful independent full notebook runs; Run 3 exceeded the 3,600-second modeling-cell timeout.

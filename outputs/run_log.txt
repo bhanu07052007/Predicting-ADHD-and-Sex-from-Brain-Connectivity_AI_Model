@@ -1,7 +1,7 @@
 Independent notebook execution record — 2026-12-05
 
 Environment: Python 3.13.5, NumPy 2.3.5, pandas 2.3.3, scikit-learn 1.9.1; package pins are in requirements.txt.
-Notebook: run_all.ipynb, executed from the repository root in a fresh kernel. The notebook runs Phase 2 preprocessing/EDA followed by the Phase 3–8 modeling pipeline.
+Notebook: run_all.ipynb, executed from the repository root through fresh-kernel nbclient sessions. The notebook runs Phase 2 preprocessing/EDA followed by the Phase 3–8 modeling pipeline. The runner invocation was NotebookClient execution of run_all.ipynb; a separate shell-wrapper command string was not retained in the original run record.
 Random seed: 42.
 
 Run 1: all notebook cells completed. The selected-model development CV project score was 0.695 +/- 0.017; the protected holdout project score was 0.697. The holdout confusion matrices and 304-row submission were produced.
